@@ -1,0 +1,2 @@
+Save music performance videos here, see README.md "Videos to add" section
+for the exact list and filenames expected.
